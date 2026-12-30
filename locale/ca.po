@@ -137,3 +137,11 @@ msgstr "IAE"
 msgctxt "view:party.party:"
 msgid "IAE"
 msgstr "IAE"
+
+msgctxt "model:party.iae,string:"
+msgid "Party Iae"
+msgstr "IAE"
+
+msgctxt "model:party.party-party.iae,string:"
+msgid "Party - Party Iae"
+msgstr "Tercer - IAE"
